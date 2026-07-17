@@ -17,14 +17,10 @@ const Header = () => {
       <p className="text-slate-500 mt-2">Vimal Tormal Poddar BCA College, Surat</p>
       
       <div className="mt-8 flex justify-center gap-4">
-        {/* Buttons ke liye uniform hover effect */}
-        <a href="#contact" className="px-6 py-2 bg-blue-600 text-white rounded-full 
+        {/* Sirf Get in Touch button bacha hai */}
+        <a href="#contact" className="px-8 py-2 bg-blue-600 text-white rounded-full 
           shadow-md hover:shadow-lg hover:-translate-y-1 transition-all duration-300">
           Get in Touch
-        </a>
-        <a href="/resume.pdf" target="_blank" className="px-6 py-2 border border-slate-300 text-slate-700 rounded-full 
-          hover:bg-slate-50 hover:border-slate-400 hover:-translate-y-1 transition-all duration-300">
-          Download Resume
         </a>
       </div>
     </header>
